@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌿 Sehat Hub - Pusat Kesehatan Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">🌿</span>
+                <h2>Sehat Hub</h2>
+                <span class="tagline">Pusat Kesehatan Digital</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#konsultasi">Konsultasi</a></li>
+                <li><a href="#jadwal">Jadwal</a></li>
+                <li><a href="#info">Info Kesehatan</a></li>
+                <li><a href="#cek">Cek Gejala</a></li>
+                <li><a href="#" class="login-btn">Masuk</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Pusat Kesehatan <span class="highlight">Digital</span><br>24 Jam</h1>
+            <p>Konsultasi dokter online, info kesehatan lengkap, dan cek gejala AI</p>
+            <div class="hero-buttons">
+                <a href="konsultasi.html" class="cta-primary">🔥 Konsultasi Sekarang</a>
+                <a href="#cek" class="cta-secondary">🩺 Cek Gejala Gratis</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUICK ACTIONS -->
+    <section class="quick-actions">
+        <div class="container">
+            <div class="action-card">
+                <div class="card-icon">📅</div>
+                <h3>Daftar Antrian</h3>
+                <p>Pilih dokter dan jadwal favorit Anda</p>
+            </div>
+            <div class="action-card">
+                <div class="card-icon">👶</div>
+                <h3>Info Anak</h3>
+                <p>Panduan kesehatan anak lengkap</p>
+            </div>
+            <div class="action-card">
+                <div class="card-icon">💊</div>
+                <h3>Info Obat</h3>
+                <p>Daftar obat dan dosis tepat</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

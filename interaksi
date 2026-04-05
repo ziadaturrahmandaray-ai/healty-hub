@@ -1,0 +1,34 @@
+// Daftar Antrian
+function daftarAntrian(dokterId) {
+    const dokterNames = ['dr. Sari, Sp.A (Anak)', 'dr. Budi, Sp.PD (Penyakit Dalam)'];
+    const nomorAntrian = Math.floor(Math.random() * 20) + 1;
+    const jamSekarang = new Date();
+    jamSekarang.setMinutes(jamSekarang.getMinutes() + nomorAntrian * 4);
+    
+    const pesan = `🎉 BERHASIL DAFTAR KONSULTASI!\n\n` +
+                 `👨‍⚕️ Dokter: ${dokterNames[dokterId-1]}\n` +
+                 `🎫 Antrian Anda: #${nomorAntrian}\n` +
+                 `⏰ Estimasi: ${jamSekarang.getHours()}:${String(jamSekarang.getMinutes()).padStart(2,'0')}\n\n` +
+                 `📱 Simpan screenshot ini sebagai bukti!`;
+    
+    alert(pesan);
+    
+    // Simpan data
+    localStorage.setItem('antrianSaya', JSON.stringify({
+        dokter: dokterNames[dokterId-1],
+        nomor: nomorAntrian,
+        waktu: jamSekarang.toLocaleString('id-ID')
+    }));
+}
+
+// Navbar Scroll Effect
+window.addEventListener('scroll', () => {
+    const header = document.querySelector('.header');
+    if (window.scrollY > 100) {
+        header.style.background = 'rgba(30, 60, 114, 0.95)';
+        header.style.backdropFilter = 'blur(10px)';
+    } else {
+        header.style.background = 'linear-gradient(135deg, #1e3c72 0%, #2a5298 100%)';
+        header.style.backdropFilter = 'none';
+    }
+});
